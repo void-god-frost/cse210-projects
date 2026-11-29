@@ -14,10 +14,11 @@ class Program
         order.DisplayShippingLabel();
         order.DisplayLabel();
         order.DisplayTotalPrice();
+        order.DisplayShippingFee();
 
         Product product2 = new Product("Eldors Bitter", 3347, 33.99f, 2);
         Product product3 = new Product("Dynabook", 50089, 100.99f, 1);
-        Address address2 = new Address("Nigeria", "Abeokuta", "Ogun state", "Obada");
+        Address address2 = new Address("USA", "Abeokuta", "Ogun state", "Obada");
         Customer customer2 = new Customer("Raphael Ogunyemi", address2);
         Order order2 = new Order(customer2);
         order2.AddOrders(product2);
@@ -25,5 +26,6 @@ class Program
         order2.DisplayShippingLabel();
         order2.DisplayLabel();
         order2.DisplayTotalPrice();
+        order2.DisplayShippingFee();
     }
 }

@@ -1,4 +1,5 @@
 using System;
+using System.Data;
 using System.Reflection.Emit;
 
 
@@ -27,6 +28,7 @@ public class Order
         {
             total += product.CostPrice();
         }
+        total += ShippingFee();
         return total;    
     }
 
@@ -83,5 +85,24 @@ public class Order
     public void DisplayTotalPrice()
     {
         Console.WriteLine($"Total Price: ${TotalPrice()}");
+    }
+
+    public float ShippingFee()
+    {
+        float fee = 0;
+        if (_customer.IsInUsa())
+        {
+            fee += 5;
+        }
+        else
+        {
+            fee += 35;
+        }
+        return fee;
+    }
+
+    public void DisplayShippingFee()
+    {
+        Console.WriteLine($"Shipping fee: ${ShippingFee()}\n");
     }
 }
