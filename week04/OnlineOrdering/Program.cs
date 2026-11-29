@@ -13,6 +13,7 @@ class Program
         order.AddOrders(product1);
         order.DisplayShippingLabel();
         order.DisplayLabel();
+        order.DisplayTotalPrice();
 
         Product product2 = new Product("Eldors Bitter", 3347, 33.99f, 2);
         Product product3 = new Product("Dynabook", 50089, 100.99f, 1);
@@ -23,5 +24,6 @@ class Program
         order2.AddOrders(product3);
         order2.DisplayShippingLabel();
         order2.DisplayLabel();
+        order2.DisplayTotalPrice();
     }
 }

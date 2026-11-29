@@ -79,4 +79,9 @@ public class Order
     {
         Console.WriteLine(ShippingLabel());   
     }
+
+    public void DisplayTotalPrice()
+    {
+        Console.WriteLine($"Total Price: ${TotalPrice()}");
+    }
 }
