@@ -1,7 +1,7 @@
 using System.Runtime.CompilerServices;
 
 
-public class BreathingActivity
+public class BreathingActivity : Activity
 {
     public BreathingActivity()
     {

@@ -1,7 +1,7 @@
 using System;
 
 
-public class ListingActivity
+public class ListingActivity : Activity
 {
     private int _count;
 

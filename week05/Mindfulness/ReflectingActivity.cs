@@ -1,7 +1,7 @@
 using System;
 
-
-public class ReflectingActivity
+ 
+public class ReflectingActivity : Activity
 {
     private List<string> _prompt;
 
@@ -36,5 +36,5 @@ public class ReflectingActivity
     {
         
     }
-    
+
 }

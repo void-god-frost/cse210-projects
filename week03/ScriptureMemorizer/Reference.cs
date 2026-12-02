@@ -11,20 +11,12 @@ public class Reference
 
     private int _endVerse;
 
-    public Reference(string book, int chapter, int verse)
+    public Reference(string book, int chapter, int verse, int endVerse)
     {
         _book = book;
         _chapter = chapter;
         _verse = verse;
-        _endVerse = verse;
-    }
-
-    public Reference(string book, int chapter, int startVerse, int endVerse)
-    {
-        _book = book;
-        _chapter = chapter;
-        _verse = startVerse;
-        _verse = endVerse;
+        _endVerse = endVerse;
     }
 
     public string GetDisplayText()
