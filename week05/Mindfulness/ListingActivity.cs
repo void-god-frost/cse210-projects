@@ -1,29 +1,29 @@
-using System;
+// using System;
 
 
-public class ListingActivity : Activity
-{
-    private int _count;
+// public class ListingActivity : Activity
+// {
+//     private int _count;
 
-    private List<string> _prompts;
+//     private List<string> _prompts;
 
-    public ListingActivity()
-    {
+//     public ListingActivity()
+//     {
         
-    }
+//     }
 
-    public void Run()
-    {
+//     public void Run()
+//     {
         
-    }
+//     }
 
-    public void GetRandomPrompt()
-    {
+//     public void GetRandomPrompt()
+//     {
         
-    }
+//     }
 
-    public List<string> GetListFromUser()
-    {
+//     public List<string> GetListFromUser()
+//     {
         
-    }
-}
+//     }
+// }

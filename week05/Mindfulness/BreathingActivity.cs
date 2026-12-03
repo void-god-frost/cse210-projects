@@ -25,8 +25,7 @@ public class BreathingActivity : Activity
             Console.WriteLine();
             Console.Write("Breathe out. . . ");
             ShowCountDown(3);
-
-            DisplayEndingMessage();
         }
+        DisplayEndingMessage();
     }
 }

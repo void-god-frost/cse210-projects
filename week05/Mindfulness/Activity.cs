@@ -19,7 +19,7 @@ public class Activity
     public void DisplayStartingMessage()
     {
         Console.WriteLine($"Activity: {_name}\nDescription: {_description}");
-        Console.WriteLine("How long, in seconds, would you like  your session? ");
+        Console.Write("How long, in seconds, would you like  your session? ");
         string session = Console.ReadLine();
         int seconds = int.Parse(session);
         _duration = seconds;
